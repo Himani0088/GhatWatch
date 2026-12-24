@@ -2,8 +2,8 @@ import requests
 
 url = "https://flood-api.open-meteo.com/v1/flood"
 
-for latitude in [29.85, 29.90, 29.95, 30.00, 30.05]:
-    for longitude in [78.10, 78.15, 78.20, 78.25]:
+for latitude in [30.00, 30.05, 30.10, 30.15, 30.20]:
+    for longitude in [78.20, 78.25, 78.30, 78.35]:
         place = {
             "latitude": latitude,
             "longitude": longitude,
