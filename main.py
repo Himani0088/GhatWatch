@@ -1,5 +1,7 @@
 import requests
 
+from database import create_table, get_readings, save_reading
+
 FLOOD_URL = "https://flood-api.open-meteo.com/v1/flood"
 
 
@@ -17,8 +19,11 @@ def get_river_flow(latitude, longitude):
 
 
 try:
-    print("Ganga at Haridwar")
+    create_table()
     for date, flow in get_river_flow(29.95, 78.15):
-        print(f"{date}: {flow} m³/s")
+        save_reading("Haridwar", date, flow)
+
+    for town, date, flow in get_readings():
+        print(f"{town} | {date} | {flow} m³/s")
 except requests.RequestException:
     print("Could not get river data. Check your internet.")
