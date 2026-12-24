@@ -17,8 +17,6 @@ def create_table():
     connection.close()
 
 
-create_table()
-print("Database is ready")
 
 def save_reading(town, date, flow):
     connection = sqlite3.connect(DB_FILE)
@@ -37,7 +35,3 @@ def get_readings():
     return rows
 
 
-create_table()
-save_reading("Haridwar", "2026-12-25", 198.53)
-save_reading("Haridwar", "2026-12-24", 199.10)
-print(get_readings())
