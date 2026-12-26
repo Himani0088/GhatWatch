@@ -2,6 +2,8 @@
 
 GhatWatch shows how much water is expected in the Ganga at Rishikesh and Haridwar over the next 7 days.
 
+**Try it here:** https://ghat-watch.streamlit.app
+
 ## Why I made this
 
 I created GhatWatch out of my interest in river safety and the need to monitor changes in the Ganga's water discharge. Growing up in Haridwar, I wanted to explore how technology and data analysis could help track unusual changes in river flow. Through this project, I aim to build a simple experimental monitoring system that could contribute to better awareness and preparedness.
